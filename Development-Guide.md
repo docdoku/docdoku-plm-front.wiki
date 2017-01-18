@@ -34,22 +34,24 @@ The application use cross-domain requests to a [DocdokuPLM](https://github.com/d
 
 ### Proxy example configuration
 
-We commonly use nginx and/or apache2 for the project, here is the configuration
+We commonly use nginx and/or apache2 for the project, here are the configurations we commonly set for development/debugging purposes
 
-
-#### HTTP
-
+#### Nginx
+    
+    # Simple http proxy
     server {
         listen 8989;
         server_name localhost;	
 
         # Static grunt server
         location / {
+            # Use grunt server (require grunt serve command)
             proxy_pass  http://localhost:9001;
 
-            # OR If you want to serve static files directly :
+            # OR serve static files directly :
+            # charset utf-8;
             # root /path/to/docdoku-web-front/dist;
-            # expires 30d;
+            # expires 0d;
             # access_log off;
         }
 
@@ -68,8 +70,7 @@ We commonly use nginx and/or apache2 for the project, here is the configuration
         }
     }
 
-#### HTTPS
-
+    # Simple https proxy
     server {
         listen 8787;
         server_name localhost;
@@ -79,9 +80,16 @@ We commonly use nginx and/or apache2 for the project, here is the configuration
         ssl_certificate     /path/to/local.crt;
         ssl_certificate_key    /path/to/local.key;
 
-        # Static grunt server
+        # Static grunt server or static files
         location / {
+            # Use grunt server (require grunt serve command)
             proxy_pass  http://localhost:9001;
+
+            # OR serve static files directly :
+            # charset utf-8;
+            # root /path/to/docdoku-web-front/dist;
+            # expires 0d;
+            # access_log off;
         }
 
         # Webservices REST
