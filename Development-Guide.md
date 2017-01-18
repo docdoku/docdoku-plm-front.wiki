@@ -20,7 +20,7 @@ Once all is ready you can run the following npm commands :
 * `npm run clean` to clean `dist` folder
 * `npm run build` to build the app to `dist` folder
 
-### Direct grunt commands
+### Grunt commands
 
 Run `npm install && bower install` before using grunt
 
@@ -31,6 +31,23 @@ Run `npm install && bower install` before using grunt
 * **grunt clean**: clean dist folder
 
 The application use cross-domain requests to a [DocdokuPLM](https://github.com/docdoku/docdoku-plm) server instance, but it can be configured for same protocol, domain and port with a proxy.
+
+You can edit `app/webapp.properties.json` if your configuration is not the default one.
+
+    {
+        # Define here DocdokuPLM server instance adresss
+        "server": {
+            "ssl": false,
+            "domain": "localhost",
+            "port": 8080,
+            "contextPath": "/"
+        },
+
+        # Define here the context path for the webapp
+        "contextPath": "/"
+    }
+
+
 
 ### Proxy example configuration
 
