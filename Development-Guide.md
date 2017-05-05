@@ -35,7 +35,7 @@ The application use cross-domain requests to a [DocdokuPLM](https://github.com/d
 You can edit `app/webapp.properties.json` if your configuration is not the default one.
 
     {
-        # Define here DocdokuPLM server instance adresss
+        # Define here DocDokuPLM server instance addresss
         "server": {
             "ssl": false,
             "domain": "localhost",
