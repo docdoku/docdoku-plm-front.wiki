@@ -30,7 +30,7 @@ Run `npm install && bower install` before using grunt
 * **grunt serve:dist**: build the application and serve the dist folder on port 9001
 * **grunt clean**: clean dist folder
 
-The application use cross-domain requests to a [DocdokuPLM](https://github.com/docdoku/docdoku-plm) server instance, but it can be configured for same protocol, domain and port with a proxy. See the [Proxy example configuration page](Proxy-example-configuration)
+The application use cross-domain requests to a [DocDokuPLM](https://github.com/docdoku/docdoku-plm) server instance, but it can be configured for same protocol, domain and port with a proxy. See the [Proxy example configuration page](Proxy-example-configuration)
 
 You can edit `app/webapp.properties.json` if your configuration is not the default one.
 
