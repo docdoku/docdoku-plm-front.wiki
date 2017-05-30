@@ -81,7 +81,7 @@ We commonly use nginx and/or apache2 for the project, here are the configuration
         DocumentRoot /path/to/docdoku-web-front/dist
 
         ProxyPreserveHost On
-        ProxyRequests On
+        ProxyRequests Off
         RewriteEngine On
 
         RewriteCond %{REQUEST_URI}  ^/ws    [NC]
