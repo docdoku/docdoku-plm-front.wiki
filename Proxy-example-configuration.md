@@ -101,8 +101,6 @@ We commonly use nginx and/or apache2 for the project, here are the configuration
         </Directory>
 
         <Directory /path/to/docdoku-web-front/dist>
-                Order allow,deny
-                Allow from all
                 Require all granted
         </Directory>
 
