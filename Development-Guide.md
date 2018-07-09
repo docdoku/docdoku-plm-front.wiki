@@ -3,14 +3,10 @@
 ### Prerequisites
 
 * DocDokuPLM server (core engine)
-* node >= 4.2.6
+* node >= 8.x
 * npm 
 * git 
 * Apache or Nginx or any proxy capable software (optional)
-
-Node module required as global: grunt-cli. To install it run (may requires sudo on linux)
-
-    npm install -g grunt-cli
 
 ### Npm scripts
 
@@ -22,7 +18,9 @@ Once all is ready you can run the following npm commands :
 
 ### Grunt commands
 
-Run `npm install && bower install` before using grunt
+Run `npm install` before using grunt
+
+Grunt command is available from node_modules/.bin/grunt
 
 * **grunt** ou **grunt build**: build all modules
 * **grunt build-module:<ModuleName>**: build a specific module
@@ -30,7 +28,7 @@ Run `npm install && bower install` before using grunt
 * **grunt serve:dist**: build the application and serve the dist folder on port 9001
 * **grunt clean**: clean dist folder
 
-The application use cross-domain requests to a [DocDokuPLM](https://github.com/docdoku/docdoku-plm) server instance, but it can be configured for same protocol, domain and port with a proxy. See the [Proxy example configuration page](Proxy-example-configuration)
+The application uses cross-domain requests to a [DocDokuPLM](https://github.com/docdoku/docdoku-plm) server instance, but it can be configured for same protocol, domain and port with a proxy. See the [Proxy example configuration page](Proxy-example-configuration)
 
 You can edit `app/webapp.properties.json` if your configuration is not the default one.
 
