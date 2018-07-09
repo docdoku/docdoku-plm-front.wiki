@@ -20,7 +20,7 @@ Once all is ready you can run the following npm commands :
 
 Run `npm install` before using grunt
 
-Grunt command is available from node_modules/.bin/grunt
+Grunt command is available from `node_modules/.bin/grunt`
 
 * **grunt** ou **grunt build**: build all modules
 * **grunt build-module:<ModuleName>**: build a specific module
