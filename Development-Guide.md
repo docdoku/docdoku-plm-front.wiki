@@ -2,7 +2,7 @@
 
 ### Prerequisites
 
-* DocDokuPLM server (core engine)
+* DocDokuPLM server (core engine) up and running
 * node >= 8.x
 * npm 
 * git 
@@ -15,6 +15,7 @@ Once all is ready you can run the following npm commands :
 * `npm run dev` to launch the grunt server
 * `npm run clean` to clean `dist` folder
 * `npm run build` to build the app to `dist` folder
+* `node_modules/.bin/grunt jshint` to validate the code rules
 
 ### Grunt commands
 
