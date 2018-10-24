@@ -1,6 +1,6 @@
 ### Proxy example configuration
 
-We commonly use nginx and/or apache2 for the project, here are the configurations we commonly set for development/debugging purposes
+We commonly use nginx and/or apache2 for the project, here are the configurations we usually set for development/debugging purposes
 
 #### Nginx
     
